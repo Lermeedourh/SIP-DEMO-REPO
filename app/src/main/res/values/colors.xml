@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sip_navy">#FF142B3B</color>
+    <color name="sip_teal">#FF087F8C</color>
+    <color name="sip_cream">#FFF7F4ED</color>
+    <color name="sip_orange">#FFF2A65A</color>
+    <color name="sip_white">#FFFFFFFF</color>
+    <color name="sip_charcoal">#FF263746</color>
+    <color name="sip_border">#FFE6E9EB</color>
+    <color name="sip_success">#FF21865A</color>
+    <color name="sip_error">#FFD94A4A</color>
+</resources>

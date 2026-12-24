@@ -1,0 +1,6 @@
+{
+  "name": "SipPort",
+  "description": "Your Favourite Shops, One App. Beverage commerce, quick-service ordering, loyalty rewards, and QR in-store ordering for Kano, Nigeria.",
+  "requestFramePermissions": ["CAMERA", "ACCESS_COARSE_LOCATION"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

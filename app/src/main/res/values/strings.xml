@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SipPort</string>
+    <string name="tagline">Your Favourite Shops, One App.</string>
+    <string name="cd_cart_button">Open shopping cart</string>
+    <string name="cd_qr_scanner">Scan in-store QR code</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_favorite">Toggle favourite</string>
+    <string name="cd_search">Search merchants and drinks</string>
+    <string name="cd_location">Select delivery location</string>
+    <string name="cd_sipport_logo">SipPort logo</string>
+</resources>
